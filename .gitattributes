@@ -1,0 +1,4 @@
+# Os scripts rodam no macOS: sempre LF, mesmo se editados no Windows.
+* text=auto eol=lf
+*.sh text eol=lf
+Brewfile text eol=lf

@@ -1,0 +1,20 @@
+# Nunca versionar credenciais nem chaves.
+passbolt-recovery-kit*.txt
+*recovery-kit*
+id_rsa*
+id_ed25519*
+*.pem
+*.key
+*.p12
+.env
+.env.*
+
+# Instaladores baixados
+*.pkg
+*.dmg
+
+# Gerados pelo brew bundle
+Brewfile.lock.json
+
+# macOS
+.DS_Store
